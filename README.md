@@ -5,7 +5,7 @@
 > Tracks a curated set of liquidity, valuation, and market-internal signals against their historical extreme zones. Updates daily via GitHub Actions. **Not a strategy. A descriptive view of where we are.**
 
 <!-- BEGIN:STAMP -->
-_Last updated: **2026-11-28 03:47 UTC**  ·  Data: FRED · Yahoo Finance · FINRA_
+_Last updated: **2026-11-29 02:55 UTC**  ·  Data: FRED · Yahoo Finance · FINRA_
 <!-- END:STAMP -->
 
 ## Current state
@@ -68,7 +68,7 @@ Validated at the 2020-03 Fed COVID pivot and 2022-01 QT pivot: SuperTrend(10, 2.
 | Net Liquidity (NETLIQ) | ↓ DOWN | 5.822 | 2024-09 | 26.0m | 🔴 TIGHTEN |
 | M2 12-month growth (M2_GROWTH) | ↑ UP | 5.539 | 2024-08 | 26.0m | 🟢 RELEASE |
 | 10Y Yield 6m change (DGS10_6M_CHG) | ↑ UP | 48.659 | 2023-10 | 37.0m | 🔴 TIGHTEN |
-| DXY 3-month % change (DXY_3M_CHG) | ↓ DOWN | 4.610 | 2025-04 | 19.0m | 🟢 RELEASE |
+| DXY 3-month % change (DXY_3M_CHG) | ↓ DOWN | 4.606 | 2025-04 | 19.0m | 🟢 RELEASE |
 <!-- END:TREND_PANEL -->
 
 ![Liquidity Trend Panel](charts/liquidity_trends.png)
@@ -88,7 +88,7 @@ Reading guide:
 | SOX vs SPX 3m RS | -16.117 | 7% | LOW [BEAR] | MOSTLY | -5.5pp |
 | NDX vs SPX 3m RS | -4.438 | 15% | LOW [BEAR] | REGIME-DEP | -8.3pp |
 | Market cap / M2 (Buffett indicator variant) | 3.209 | 99% | HIGH [BEAR] | TOMBSTONE | *failed stability test* |
-| Russell 2000 vs SPX 3m RS | -2.019 | 36% | MID [mid] | — | — |
+| Russell 2000 vs SPX 3m RS | -2.018 | 36% | MID [mid] | — | — |
 | 10Y Treasury 3m change | 28.630 | 74% | MID [mid] | — | — |
 <!-- END:SIGNAL_TABLE -->
 
