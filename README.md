@@ -5,7 +5,7 @@
 > Tracks a curated set of liquidity, valuation, and market-internal signals against their historical extreme zones. Updates daily via GitHub Actions. **Not a strategy. A descriptive view of where we are.**
 
 <!-- BEGIN:STAMP -->
-_Last updated: **2026-12-03 21:24 UTC**  ·  Data: FRED · Yahoo Finance · FINRA_
+_Last updated: **2026-12-04 10:58 UTC**  ·  Data: FRED · Yahoo Finance · FINRA_
 <!-- END:STAMP -->
 
 ## Current state
@@ -64,11 +64,11 @@ Validated at the 2020-03 Fed COVID pivot and 2022-01 QT pivot: SuperTrend(10, 2.
 
 | Variable | Direction | Current | Last flip | Age | Implication |
 |---|:-:|---:|:-:|---:|:-:|
-| Fed Balance Sheet (WALCL) | ↑ UP | 6.745 | 2026-04 | 7.0m | 🟢 RELEASE |
-| Net Liquidity (NETLIQ) | ↓ DOWN | 5.822 | 2024-09 | 26.0m | 🔴 TIGHTEN |
+| Fed Balance Sheet (WALCL) | ↑ UP | 6.738 | 2026-04 | 8.0m | 🟢 RELEASE |
+| Net Liquidity (NETLIQ) | ↓ DOWN | 5.774 | 2024-09 | 27.0m | 🔴 TIGHTEN |
 | M2 12-month growth (M2_GROWTH) | ↑ UP | 5.539 | 2024-08 | 26.0m | 🟢 RELEASE |
 | 10Y Yield 6m change (DGS10_6M_CHG) | ↑ UP | 59.452 | 2023-10 | 38.0m | 🔴 TIGHTEN |
-| DXY 3-month % change (DXY_3M_CHG) | ↓ DOWN | 3.546 | 2025-04 | 20.0m | 🟢 RELEASE |
+| DXY 3-month % change (DXY_3M_CHG) | ↓ DOWN | 3.762 | 2025-04 | 20.0m | 🟢 RELEASE |
 <!-- END:TREND_PANEL -->
 
 ![Liquidity Trend Panel](charts/liquidity_trends.png)
@@ -85,7 +85,7 @@ Reading guide:
 | Signal | Current value | Percentile | Zone | Tier | Effect (12m fwd SPX) |
 |---|---:|---:|:-:|:-:|---:|
 | Margin debt / M2 | 0.062 | 99% | HIGH [BEAR] | DURABLE | -13.2pp |
-| SOX vs SPX 3m RS | -18.170 | 6% | LOW [BEAR] | MOSTLY | -5.5pp |
+| SOX vs SPX 3m RS | -18.171 | 6% | LOW [BEAR] | MOSTLY | -5.5pp |
 | NDX vs SPX 3m RS | -6.189 | 9% | LOW [BEAR] | REGIME-DEP | -8.3pp |
 | Market cap / M2 (Buffett indicator variant) | 3.209 | 99% | HIGH [BEAR] | TOMBSTONE | *failed stability test* |
 | Russell 2000 vs SPX 3m RS | 2.645 | 71% | MID [mid] | — | — |
