@@ -1,5 +1,5 @@
 {
-  "captured_utc": "2026-12-08 07:29 UTC",
+  "captured_utc": "2026-12-09 06:32 UTC",
   "net_effect_pp": -27.0,
   "triggered_durable_bear": [
     {
@@ -29,8 +29,8 @@
     {
       "name": "NDX_SPX_RS",
       "short_name": "NDX vs SPX 3m RS",
-      "current_value": -7.836661410996171,
-      "current_percentile": 0.06300813008130081,
+      "current_value": -7.452863781769992,
+      "current_percentile": 0.07113821138211382,
       "zone": "LOW",
       "tier": "REGIME-DEP",
       "effect_pp": -8.3,
@@ -39,8 +39,8 @@
     {
       "name": "SOX_SPX_RS",
       "short_name": "SOX vs SPX 3m RS",
-      "current_value": -24.568623611899,
-      "current_percentile": 0.030848329048843187,
+      "current_value": -25.412121682601608,
+      "current_percentile": 0.02570694087403599,
       "zone": "LOW",
       "tier": "MOSTLY",
       "effect_pp": -5.5,
@@ -49,8 +49,8 @@
     {
       "name": "RUT_SPX_RS",
       "short_name": "Russell 2000 vs SPX 3m RS",
-      "current_value": 3.2276631706613435,
-      "current_percentile": 0.7547974413646056,
+      "current_value": 2.4057409988856415,
+      "current_percentile": 0.6993603411513859,
       "zone": "MID",
       "tier": "\u2014",
       "effect_pp": null,
@@ -59,8 +59,8 @@
     {
       "name": "Y10_3M_CHG",
       "short_name": "10Y Treasury 3m change",
-      "current_value": 6.595238095237921,
-      "current_percentile": 0.5366795366795367,
+      "current_value": 5.6952380952379755,
+      "current_percentile": 0.5238095238095238,
       "zone": "MID",
       "tier": "\u2014",
       "effect_pp": null,

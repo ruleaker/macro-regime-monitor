@@ -5,7 +5,7 @@
 > Tracks a curated set of liquidity, valuation, and market-internal signals against their historical extreme zones. Updates daily via GitHub Actions. **Not a strategy. A descriptive view of where we are.**
 
 <!-- BEGIN:STAMP -->
-_Last updated: **2026-12-08 07:29 UTC**  ·  Data: FRED · Yahoo Finance · FINRA_
+_Last updated: **2026-12-09 06:32 UTC**  ·  Data: FRED · Yahoo Finance · FINRA_
 <!-- END:STAMP -->
 
 ## Current state
@@ -24,7 +24,7 @@ _Last updated: **2026-12-08 07:29 UTC**  ·  Data: FRED · Yahoo Finance · FINR
 A weighted combination of the validated signals, designed as a medium-term (swing) auxiliary read of where the market sits in its macro cycle. Extreme percentiles (top/bottom decile of the composite's own history) historically carry significant 12-month forward-return effects; the mid range is honestly inconclusive.
 
 <!-- BEGIN:COMPOSITE -->
-Composite value: `+0.870`  ·  Composite percentile: `100%`  ·  Zone: **EXTREME_HIGH** (**↑ TOP-LEANING**)
+Composite value: `+0.852`  ·  Composite percentile: `100%`  ·  Zone: **EXTREME_HIGH** (**↑ TOP-LEANING**)
 
 _EXTREME HIGH (warning / top-leaning)_
 
@@ -67,8 +67,8 @@ Validated at the 2020-03 Fed COVID pivot and 2022-01 QT pivot: SuperTrend(10, 2.
 | Fed Balance Sheet (WALCL) | ↑ UP | 6.738 | 2026-04 | 8.0m | 🟢 RELEASE |
 | Net Liquidity (NETLIQ) | ↓ DOWN | 5.774 | 2024-09 | 27.0m | 🔴 TIGHTEN |
 | M2 12-month growth (M2_GROWTH) | ↑ UP | 5.539 | 2024-08 | 26.0m | 🟢 RELEASE |
-| 10Y Yield 6m change (DGS10_6M_CHG) | ↑ UP | 58.452 | 2023-10 | 38.0m | 🔴 TIGHTEN |
-| DXY 3-month % change (DXY_3M_CHG) | ↓ DOWN | 3.153 | 2025-04 | 20.0m | 🟢 RELEASE |
+| 10Y Yield 6m change (DGS10_6M_CHG) | ↑ UP | 57.552 | 2023-10 | 38.0m | 🔴 TIGHTEN |
+| DXY 3-month % change (DXY_3M_CHG) | ↓ DOWN | 3.282 | 2025-04 | 20.0m | 🟢 RELEASE |
 <!-- END:TREND_PANEL -->
 
 ![Liquidity Trend Panel](charts/liquidity_trends.png)
@@ -85,11 +85,11 @@ Reading guide:
 | Signal | Current value | Percentile | Zone | Tier | Effect (12m fwd SPX) |
 |---|---:|---:|:-:|:-:|---:|
 | Margin debt / M2 | 0.062 | 99% | HIGH [BEAR] | DURABLE | -13.2pp |
-| SOX vs SPX 3m RS | -24.569 | 3% | LOW [BEAR] | MOSTLY | -5.5pp |
-| NDX vs SPX 3m RS | -7.837 | 6% | LOW [BEAR] | REGIME-DEP | -8.3pp |
+| SOX vs SPX 3m RS | -25.412 | 3% | LOW [BEAR] | MOSTLY | -5.5pp |
+| NDX vs SPX 3m RS | -7.453 | 7% | LOW [BEAR] | REGIME-DEP | -8.3pp |
 | Market cap / M2 (Buffett indicator variant) | 3.209 | 99% | HIGH [BEAR] | TOMBSTONE | *failed stability test* |
-| Russell 2000 vs SPX 3m RS | 3.228 | 75% | MID [mid] | — | — |
-| 10Y Treasury 3m change | 6.595 | 54% | MID [mid] | — | — |
+| Russell 2000 vs SPX 3m RS | 2.406 | 70% | MID [mid] | — | — |
+| 10Y Treasury 3m change | 5.695 | 52% | MID [mid] | — | — |
 <!-- END:SIGNAL_TABLE -->
 
 Zone marker decodes to historical bias when this signal is in this zone — not a recommendation. See `research/findings.md` for the audit trail and limitations of each signal.
