@@ -1,0 +1,80 @@
+{
+  "captured_utc": "2026-12-10 10:15 UTC",
+  "net_effect_pp": -27.0,
+  "triggered_durable_bear": [
+    {
+      "name": "MARGIN_M2",
+      "effect_pp": -13.2
+    }
+  ],
+  "triggered_durable_bull": [],
+  "triggered_mostly_bear": [
+    {
+      "name": "SOX_SPX_RS",
+      "effect_pp": -5.5
+    }
+  ],
+  "triggered_mostly_bull": [],
+  "rows": [
+    {
+      "name": "MARGIN_M2",
+      "short_name": "Margin debt / M2",
+      "current_value": 0.061546437313026926,
+      "current_percentile": 0.9860335195530726,
+      "zone": "HIGH",
+      "tier": "DURABLE",
+      "effect_pp": -13.2,
+      "latest_date": "2026-10"
+    },
+    {
+      "name": "NDX_SPX_RS",
+      "short_name": "NDX vs SPX 3m RS",
+      "current_value": -6.907120981789472,
+      "current_percentile": 0.07723577235772358,
+      "zone": "LOW",
+      "tier": "REGIME-DEP",
+      "effect_pp": -8.3,
+      "latest_date": "2026-12"
+    },
+    {
+      "name": "SOX_SPX_RS",
+      "short_name": "SOX vs SPX 3m RS",
+      "current_value": -22.965375153716316,
+      "current_percentile": 0.04113110539845758,
+      "zone": "LOW",
+      "tier": "MOSTLY",
+      "effect_pp": -5.5,
+      "latest_date": "2026-12"
+    },
+    {
+      "name": "RUT_SPX_RS",
+      "short_name": "Russell 2000 vs SPX 3m RS",
+      "current_value": 3.0841953195498872,
+      "current_percentile": 0.7356076759061834,
+      "zone": "MID",
+      "tier": "\u2014",
+      "effect_pp": null,
+      "latest_date": "2026-12"
+    },
+    {
+      "name": "Y10_3M_CHG",
+      "short_name": "10Y Treasury 3m change",
+      "current_value": 5.095238095237953,
+      "current_percentile": 0.5148005148005148,
+      "zone": "MID",
+      "tier": "\u2014",
+      "effect_pp": null,
+      "latest_date": "2026-12"
+    },
+    {
+      "name": "MCAP_M2",
+      "short_name": "Market cap / M2 (Buffett indicator variant)",
+      "current_value": 3.2089901515119323,
+      "current_percentile": 0.9889867841409692,
+      "zone": "HIGH",
+      "tier": "TOMBSTONE",
+      "effect_pp": null,
+      "latest_date": "2026-10"
+    }
+  ]
+}
