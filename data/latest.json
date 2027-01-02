@@ -1,5 +1,5 @@
 {
-  "captured_utc": "2027-01-01 02:33 UTC",
+  "captured_utc": "2027-01-02 02:31 UTC",
   "net_effect_pp": -27.0,
   "triggered_durable_bear": [
     {
@@ -29,7 +29,7 @@
     {
       "name": "NDX_SPX_RS",
       "short_name": "NDX vs SPX 3m RS",
-      "current_value": -5.577148401535781,
+      "current_value": -5.577155165663861,
       "current_percentile": 0.11382113821138211,
       "zone": "LOW",
       "tier": "REGIME-DEP",
@@ -39,7 +39,7 @@
     {
       "name": "SOX_SPX_RS",
       "short_name": "SOX vs SPX 3m RS",
-      "current_value": -22.113160781369,
+      "current_value": -22.113168925053216,
       "current_percentile": 0.04627249357326478,
       "zone": "LOW",
       "tier": "MOSTLY",
@@ -49,7 +49,7 @@
     {
       "name": "RUT_SPX_RS",
       "short_name": "Russell 2000 vs SPX 3m RS",
-      "current_value": -1.2933726912752075,
+      "current_value": -1.293455426146961,
       "current_percentile": 0.417910447761194,
       "zone": "MID",
       "tier": "\u2014",
